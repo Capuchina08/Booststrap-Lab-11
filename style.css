@@ -1,0 +1,12 @@
+.text-center{
+    color: red;
+}
+.text-end{
+    color: blue;
+}
+.text-start{
+    color: rgb(1, 40, 1);
+}
+body {
+    background-color: #faebc1;
+}

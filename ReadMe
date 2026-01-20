@@ -1,0 +1,27 @@
+# Lab AD-11: Uso de Bootstrap
+
+[cite_start]Este repositorio contiene la práctica de laboratorio enfocada en la implementación del framework CSS **Bootstrap** para el diseño de interfaces web responsivas y estilizadas[cite: 1, 23].
+
+## 🎯 Objetivos del Laboratorio
+
+El proyecto demuestra el uso de componentes y utilidades de Bootstrap completando las siguientes tareas:
+
+* [cite_start]**Instalación**: Integración de Bootstrap mediante enlace CDN en el encabezado del HTML[cite: 30, 33].
+* [cite_start]**Contenedores (Layout)**: Uso de contenedores de ancho variable para agrupar todos los elementos del sitio de forma ordenada[cite: 38].
+* [cite_start]**Componentes de Botones**: Implementación de botones con diferentes estados y colores semánticos (Primary, Secondary, Danger, etc.)[cite: 45, 50].
+* **Alineación de Texto**: Uso de clases de utilidad para alinear párrafos a la izquierda, centro y derecha. [cite_start]Se incluye estilizado de color para el texto centrado[cite: 55, 60].
+* **Tarjetas (Cards)**: Creación de una tarjeta compleja que incluye:
+    * Imagen de cabecera.
+    * Título "Hoja de ruta".
+    * [cite_start]Lista de frutas (Manzana, Plátano, Naranja) integrada con `list-group`[cite: 72, 77, 80].
+
+## 🛠️ Tecnologías
+
+* **HTML5**: Estructura semántica.
+* **Bootstrap 5**: Framework de estilos para diseño responsivo.
+
+## 📄 Cómo ver el proyecto
+
+1.  Clona este repositorio o descarga el archivo `.html`.
+2.  Abre el archivo `index.html` en tu navegador web de preferencia.
+3.  Asegúrate de tener conexión a internet para que carguen los estilos desde el CDN de Bootstrap.
